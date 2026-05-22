@@ -1,6 +1,6 @@
 cask "mac-display-bar" do
-  version "0.0.1-alpha.0"
-  sha256 "4974f22e6d632d8cbe94f73240c98c99d6468a95dfc1e65301abd593415ce596"
+  version "0.0.1-alpha.1"
+  sha256 "815c4ff12ea31d4c3f1eb84af312af25fd47929682024d55c1eb247a4f76f355"
 
   url "https://github.com/jingjing2222/mac-display-bar/releases/download/v#{version}/macDisplayBar-#{version}.zip"
   name "macDisplayBar"
